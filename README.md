@@ -10,7 +10,7 @@ We are a small tech studio out of the St. Louis area. We build web apps, develop
 
 ### Buildtober 2026
 
-31 projects in 31 days, all open source under MIT. Three of them run in your browser at [kitsunetechnologies.org/play](https://kitsunetechnologies.org/play/).
+31 projects in 31 days, all open source under MIT.
 
 <details>
 <summary>All 31 projects</summary>
