@@ -72,6 +72,6 @@ We also ship a pack of Minecraft plugins and a few Godot games. Browse the repos
 
 - Site: [kitsunetechnologies.org](https://kitsunetechnologies.org)
 - Work: [kitsunetechnologies.org/work](https://kitsunetechnologies.org/work)
-- Email: Support@kitsunetechnologies.org
+- Email: Founder@kitsunetechnologies.org
 
 <sub>Issues and PRs welcome on anything here.</sub>
